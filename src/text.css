@@ -1,0 +1,18 @@
+.txtCon{
+    width: 100px;
+    height: 100px;
+    background-color: rosybrown;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.txtCon h1{
+    font-size: 50px;
+
+    border-radius: 50%;
+    border: none;
+    color: white;
+}
